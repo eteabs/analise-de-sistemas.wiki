@@ -19,14 +19,18 @@ Carga Horária (Horas-aula): 80 horas de aulas práticas em Laboratório
 <td>1.1. Identificar técnicas de modelagem de sistemas.</td>
 <td>
 
-[1. Conceito de Engenharia de Sistemas](https://github.com/eteabs/analise-de-sistemas/wiki/Engenharia-de-Sistemas)
+[1. Conceito de Engenharia de Sistemas](https://github.com/eteabs/analise-de-sistemas/wiki/1-Engenharia-de-Sistemas)
 
 </td>
 </tr>
 <tr>
 <td></td>
 <td>1.2. Coletar requisitos de usuários e sistemas.</td>
-<td>2. Conceito de Análise de Sistema Estruturado</td>
+<td>
+
+[2. Conceito de Análise de Sistema Estruturado](https://github.com/eteabs/analise-de-sistemas/wiki/2-Analise-de-Sistema-Estruturado)
+
+</td>
 </tr>
 <tr>
 <td></td>

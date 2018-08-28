@@ -17,7 +17,11 @@ Carga Horária (Horas-aula): 80 horas de aulas práticas em Laboratório
 <tr>
 <td>1. Contextualizar e aplicar técnicas de modelagem de dados para desenvolvimento de projetos de sistemas.</td>
 <td>1.1. Identificar técnicas de modelagem de sistemas.</td>
-<td>1. Conceito de Engenharia de Sistemas</td>
+<td>
+
+[1. Conceito de Engenharia de Sistemas](https://github.com/eteabs/analise-de-sistemas/wiki/Engenharia-de-Sistemas)
+
+</td>
 </tr>
 <tr>
 <td></td>

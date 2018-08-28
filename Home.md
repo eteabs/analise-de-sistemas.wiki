@@ -22,7 +22,7 @@ Carga Horária (Horas-aula): 80 horas de aulas práticas em Laboratório
 <tr>
 <td></td>
 <td>1.2. Coletar requisitos de usuários e sistemas.</td>
-<td>2. Conceito de Análise Sistema Estruturado</td>
+<td>2. Conceito de Análise de Sistema Estruturado</td>
 </tr>
 <tr>
 <td></td>

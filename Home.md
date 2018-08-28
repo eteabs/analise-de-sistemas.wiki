@@ -101,3 +101,26 @@ Carga Horária (Horas-aula): 80 horas de aulas práticas em Laboratório
 </tr>
 </tbody>
 </table>
+
+***
+
+|Bibliografia Básica Sugerida||
+|||
+
+
+|SOMMERVILLE, Ian. Engenharia de software. 8a Edição. Pearson Education, 2008.|
+LARMAN. Graig. Utilizando UML e Padrões: uma introdução à análise e projetos orientados a objetos.Bookman, 2004.
+FOWLER, Martin. UML Essencial: um breve guia para a linguagem-padrão de modelagem de objetos. 3a Edição. Bookman, 2005.
+BOOCH, Grady; RUMBAUGH, James; JACOBSON, Ivar. UML: Guia do Usuário, Segunda Edição. Editora Campus / Elsevier.
+
+Bibliografia Complementar sugerida
+PRESSMAN, Roger S. Engenharia de Software. 7a Edição. Bookman, 2010.
+FURLAN, José D. Modelagem de Objetos Através da UML. Makron Books, 1998.
+BOOCH, Grady. Object-oriented analysis and design with applications. Addison-Wesley, 1994.
+FLIORINI, Soeli T. Engenharia de Software com CMM. Brasport, 1998.
+GAMMA, Erich; HELM, Richard; RALPH, Johnson; VLISSIDES, John. Padrões de Projeto: soluções reutilizáveis de software orientado a objetos. Bookman, 2000.
+
+Software(s) de Apoio:
+Astah Community Edition
+ArgoUML
+Microsoft Visual Studio
